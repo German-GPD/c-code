@@ -1,6 +1,14 @@
 #include <stdio.h>
 
 int main() {
-    printf("hello world \n");
-    return 0;
+    char name;
+
+        printf("write u name: \n");
+        scanf("%c", &name);
+        switch (name) {
+            case 'name':
+                printf("u name: %c \n");
+
+                return 0;
+        }
 }
