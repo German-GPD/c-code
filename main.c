@@ -1,13 +1,13 @@
 #include <stdio.h>
 
 int main() {
-    char name;
+    char num_0;
 
-        printf("write u name: \n");
-        scanf("%c", &name);
-        switch (name) {
-            case 'name':
-                printf("u name: %c \n");
+        printf("write u num: \n");
+        scanf("%d", &num_0);
+        switch (num_0) {
+            case 'num_0':
+                printf("u num: %d \n");
 
                 return 0;
         }
