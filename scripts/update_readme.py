@@ -9,6 +9,7 @@ total = len(skills)
 percent = round(completed * 100 / total) if total else 0
 bar = "█" * round(percent / 5) + "░" * (20 - round(percent / 5))
 
+
 def roadmap(lang):
     result = []
     for category in data["categories"]:
@@ -18,11 +19,6 @@ def roadmap(lang):
         result.append("")
     return "\n".join(result)
 
-def project_list(lang):
-    return "\n".join(
-        "- [" + ("x" if item["done"] else " ") + "] " + item[lang]
-        for item in data["projects"]
-    )
 
 readme = """<!-- AUTO-GENERATED FROM progress.json. Edit progress.json instead. -->
 # C Programming — Learning Journey
@@ -57,18 +53,6 @@ This is a learning project, not production software.
 {roadmap_ru}
 ---
 
-## 🧪 Practice Projects / Практические проекты
-
-### 🇬🇧 English
-
-{projects_en}
-
-### 🇷🇺 Русский
-
-{projects_ru}
-
----
-
 ## ⚙️ How to update progress / Как обновлять прогресс
 
 1. Open progress.json.
@@ -83,8 +67,12 @@ This is a learning project, not production software.
 
 **One step at a time. Learning C from zero. / Шаг за шагом. Изучаю C с нуля.**
 """.format(
-    percent=percent, bar=bar, completed=completed, total=total,
-    roadmap_en=roadmap("en"), roadmap_ru=roadmap("ru"),
-    projects_en=project_list("en"), projects_ru=project_list("ru")
+    percent=percent,
+    bar=bar,
+    completed=completed,
+    total=total,
+    roadmap_en=roadmap("en"),
+    roadmap_ru=roadmap("ru"),
 )
+
 (ROOT / "README.md").write_text(readme, encoding="utf-8")
