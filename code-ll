@@ -1,36 +1,19 @@
 #include <stdio.h>
 
-int main(void) {
-    double a, b;
-    char op;
+int main() {
 
-    printf("Введите выражение (например, 12.5 * 4): ");
-    if (scanf("%lf %c %lf", &a, &op, &b) != 3) {
-        printf("Ошибка ввода.\n");
-        return 1;
-    }
+    int age;
 
-    switch (op) {
-        case '+':
-            printf("Результат: %.4f\n", a + b);
-            break;
-        case '-':
-            printf("Результат: %.4f\n", a - b);
-            break;
-        case '*':
-            printf("Результат: %.4f\n", a * b);
-            break;
-        case '/':
-            if (b == 0.0) {
-                printf("Ошибка: деление на ноль.\n");
-                return 1;
-            }
-            printf("Результат: %.4f\n", a / b);
-            break;
-        default:
-            printf("Неизвестная операция '%c'. Используйте +, -, * или /.\n", op);
-            return 1;
-    }
+    printf("Enter ur age: ");
+    scanf("%d", &age);
+
+        if (age > 18) {
+            printf("Your age is bigger than 18. Age is %d\n", age);
+        } else if (age < 18) {
+            printf("Your age is less than 18. Age is %d\n", age);
+        } else {
+            printf("Your age is equal 18. Age is %d\n", age);
+        }
 
     return 0;
 }
