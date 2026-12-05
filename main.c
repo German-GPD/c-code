@@ -36,6 +36,10 @@ int main() {
 
             printf("%f\n", num_0 / num_1);
 
+        } else if (num_1 == 0) {
+
+            printf("ERROR");
+
         } else {
 
             printf("Invalid action\n");
