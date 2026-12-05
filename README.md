@@ -101,20 +101,6 @@ This is a learning project, not production software.
 
 ---
 
-## 🧪 Practice Projects / Практические проекты
-
-### 🇬🇧 English
-
-- [x] Simple calculator
-- [ ] More projects as I progress
-
-### 🇷🇺 Русский
-
-- [x] Простой калькулятор
-- [ ] Новые проекты по мере обучения
-
----
-
 ## ⚙️ How to update progress / Как обновлять прогресс
 
 1. Open progress.json.
