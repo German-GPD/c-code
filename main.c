@@ -1,8 +1,9 @@
+
 #include <stdio.h>
 
 int main() {
 
-    const float PI = 3.14;
+    const float PI = 3.14159;
 
     float diameter;
     float radius;
@@ -10,17 +11,19 @@ int main() {
     float area;
 
     printf("Enter the diameter: ");
-    scanf("%f", &diameter);
 
-    printf("Enter the radius: ");
-    scanf("%f", &radius);
+    if (scanf("%f", &diameter) != 1 || diameter <= 0) {
+        printf("Invalid diameter\n");
+        return 1;
+    }
 
-    circ = PI * radius * radius;
-    area = diameter * radius;
+    radius = diameter / 2;
 
-    printf("The area of the circle is: %.2f", area);
+    circ = 2 * PI * radius;
+    area = PI * radius * radius;
+
+    printf("The circumference of the circle is: %.2f\n", circ);
+    printf("The area of the circle is: %.2f\n", area);
 
     return 0;
-
-
 }
