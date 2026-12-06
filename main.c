@@ -2,50 +2,25 @@
 
 int main() {
 
-    int action;
-    float num_0, num_1;
+    const float PI = 3.14;
 
-    printf("Enter ur 1st number: ");
-    scanf("%f", &num_0);
+    float diameter;
+    float radius;
+    float circ;
+    float area;
 
-    printf("Enter ur 2nd number: ");
-    scanf("%f", &num_1);
+    printf("Enter the diameter: ");
+    scanf("%f", &diameter);
 
-    printf("---ACTIONS---\n"
-       "0 -> +\n"
-       "1 -> -\n"
-       "2 -> *\n"
-       "3 -> /\n");
+    printf("Enter the radius: ");
+    scanf("%f", &radius);
 
-    printf("Enter ur action: ");
-    scanf("%d", &action);
+    circ = PI * radius * radius;
+    area = diameter * radius;
 
-        if (action == 0) {
+    printf("The area of the circle is: %.2f", area);
 
-            printf("%f\n", num_0 + num_1);
-
-        } else if (action == 1) {
-
-            printf("%f\n", num_0 - num_1);
-
-        } else if (action == 2) {
-
-            printf("%f\n", num_0 * num_1);
-
-        } else if (action == 3) {
-
-            printf("%f\n", num_0 / num_1);
-
-        } else if (num_1 == 0) {
-
-            printf("ERROR");
-
-        } else {
-
-            printf("Invalid action\n");
-
-                return 0;
-        }
+    return 0;
 
 
 }
